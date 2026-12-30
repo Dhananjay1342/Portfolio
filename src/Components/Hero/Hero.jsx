@@ -1,6 +1,6 @@
 import React from 'react'
 import './Hero.css'
-import profile_img from '../../assets/profile_img.svg'
+import profile_img from '../../assets/profile_img.jpg'
 import AnchorLinkPkg from 'react-anchor-link-smooth-scroll'
 const AnchorLink = AnchorLinkPkg.default || AnchorLinkPkg
 
